@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.w-100{
+    width: 100%;
+}
+.min-100-vh{
+    min-height: 100vh;
+}
+.items-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: -12px;
+    padding-right: -12px;
+}
+.col-3{
+    width: 25%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.font{  
+  font-family: "Work Sans", sans-serif;
+  text-align: center;
+  padding: 12px;
+  font-weight: 500;
+}
+.relative{
+    position: relative;
+    overflow: hidden;
+}
+.icon-box-container{
+  position: absolute;
+  top: 25px;
+  right: -100%;
+  transition: all 500ms linear;
+}
+.icon-box{
+  background-color: white;
+  fill: #ff5300;
+  transition: all 500ms linear;
+}
+
+.icon-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    margin-right: 0;
+}
+.icon-box:hover{
+         background-color: #ff5300;
+}
+.icon-box:hover svg path{
+  fill: #ffffff;
+} 
+.card:hover .icon-box-container{
+    right: 0%;
+}
+.card{
+box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.1);
+}
+p.font{
+  color: gray;
+}
+@media (min-width:576px) {
+    .col-sm-6 {
+        width: 50%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+   
+}
+
+@media (min-width:768px) {
+    .col-md-4 {
+        width: 33.33%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    
+}
+@media (min-width:992px) {
+    .col-lg-3 {
+        width: 25%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+@media (max-width:768px) {
+    .row-gap{
+        row-gap: 20px;
+    }
+}
